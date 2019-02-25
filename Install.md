@@ -8,4 +8,4 @@ You'll need the following modules from pip:
 
 Download our repo, and then cd into src.
 
-Run python3 mirata.py --live-dangerously. You can then select your OS and Mirata should take over the installation of Aleph One from there.
+Run python3 main.py --live-dangerously --refactor-override. You can then select your OS and Mirata should take over the installation of Aleph One from there.
